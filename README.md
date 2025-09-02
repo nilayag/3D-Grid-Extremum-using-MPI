@@ -14,10 +14,4 @@ This project implements a parallel MPI algorithm to compute local minima and max
 ## Results Summary  
 - Computation scales effectively up to 32 processes  
 - Overhead from communication dominates at higher process counts  
-- Read time increases with more processes due to distribution overhead  
-
-## Contributors  
-- **Aarsh Walavalkar (220013)** – Code base, measurement logic, report  
-- **Bhaumik Chawda (220292)** – MPI datatypes, debugging, report  
-- **Nilay Agarwal (220714)** – MPI datatypes, debugging, report  
-- **Tanush Goel (221131)** – Data distribution optimizations, report  
+- Read time increases with more processes due to distribution overhead
